@@ -98,7 +98,7 @@ st.markdown(
     """
     <div class="selection-note">
         Deployed models: Ridge regression for next-year ROA and logistic regression for the next-year loss proxy.
-        The random-forest alternatives did not meet the prespecified practical and statistical selection criteria.
+        The random-forest alternative did not meet the prespecified practical and statistical selection criteria.
     </div>
     """,
     unsafe_allow_html=True,
@@ -184,7 +184,7 @@ if predict_clicked:
     )
     st.plotly_chart(figure, width="stretch")
     st.info(
-        "This is a decision-support estimate based on a small historical panel. "
+        "This is a decision-support estimate based on a small historical panel."
         "The classification target is a next-year negative-net-income proxy, not bankruptcy or default."
     )
 
