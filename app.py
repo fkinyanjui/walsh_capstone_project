@@ -98,7 +98,7 @@ st.markdown(
     """
     <div class="selection-note">
         Deployed models: Ridge regression for next-year ROA and logistic regression for the next-year loss proxy.
-        The random-forest alternatives did not meet the notebook's prespecified practical and statistical selection criteria.
+        The random-forest alternatives did not meet the prespecified practical and statistical selection criteria.
     </div>
     """,
     unsafe_allow_html=True,
